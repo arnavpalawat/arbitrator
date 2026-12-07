@@ -32,7 +32,7 @@ async def run_scan(
     markets_by_platform: dict[Platform, list[NormalizedMarket]] = {}
     all_markets: list[NormalizedMarket] = []
 
-    for name, task in tasks.items():
+    for task in tasks.values():
         markets = await task
         if markets:
             platform = markets[0].platform

@@ -4,7 +4,6 @@ from arbitrator.matching.engine import match_markets
 from arbitrator.matching.normalizer import normalize_title
 from arbitrator.models.event import NormalizedMarket, Outcome, Platform
 
-
 # --- Normalizer tests ---
 
 

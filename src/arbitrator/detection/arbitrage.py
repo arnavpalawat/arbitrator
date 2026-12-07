@@ -5,7 +5,7 @@ from __future__ import annotations
 import logging
 from collections import defaultdict
 
-from arbitrator.models.event import NormalizedEvent, NormalizedMarket, Outcome, Platform
+from arbitrator.models.event import NormalizedEvent, NormalizedMarket, Outcome
 from arbitrator.models.opportunity import ArbitrageOpportunity, ArbitrageType
 from arbitrator.utils.math import arbitrage_profit
 
@@ -59,7 +59,7 @@ def detect_cross_platform_arbs(
         # For binary markets: find cheapest Yes and cheapest No
         best_outcomes: list[Outcome] = []
         best_prices: list[float] = []
-        for name, price_list in outcome_prices.items():
+        for price_list in outcome_prices.values():
             cheapest_price, cheapest_outcome = min(price_list, key=lambda x: x[0])
             best_outcomes.append(cheapest_outcome)
             best_prices.append(cheapest_price)

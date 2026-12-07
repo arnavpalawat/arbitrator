@@ -5,7 +5,6 @@ from arbitrator.models.event import NormalizedEvent, NormalizedMarket, Outcome, 
 from arbitrator.models.opportunity import ArbitrageType
 from arbitrator.utils.math import arbitrage_profit, best_prices_across_markets, overround
 
-
 # --- Math utility tests ---
 
 

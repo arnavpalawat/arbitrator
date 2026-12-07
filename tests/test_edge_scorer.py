@@ -1,6 +1,6 @@
 """Tests for edge scoring."""
 
-from arbitrator.detection.edge_scorer import score_opportunity, rank_opportunities
+from arbitrator.detection.edge_scorer import rank_opportunities, score_opportunity
 from arbitrator.models.event import NormalizedMarket, Outcome, Platform
 from arbitrator.models.opportunity import ArbitrageOpportunity, ArbitrageType
 

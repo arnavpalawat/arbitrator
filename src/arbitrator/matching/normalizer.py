@@ -9,7 +9,7 @@ def normalize_title(title: str) -> str:
     """Normalize a market title for comparison."""
     t = title.lower().strip()
     # Remove common prefixes
-    for prefix in ("will ", "will the ", "is ", "are ", "does ", "do "):
+    for prefix in ("will the ", "will ", "is ", "are ", "does ", "do ", "the "):
         t = t.removeprefix(prefix)
     # Remove trailing question marks and periods
     t = t.rstrip("?.!")

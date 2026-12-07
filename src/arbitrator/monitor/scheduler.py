@@ -20,7 +20,7 @@ async def fetch_with_retry(
     for attempt in range(max_retries + 1):
         try:
             return await adapter.fetch_markets()
-        except Exception as e:
+        except (OSError, ValueError, RuntimeError) as e:
             if attempt < max_retries:
                 wait = 2 ** (attempt + 1)
                 logger.warning("%s: attempt %d failed (%s), retrying in %ds", name, attempt + 1, e, wait)
